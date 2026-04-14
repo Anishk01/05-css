@@ -1,0 +1,15 @@
+.btn {
+  margin-top: 200px;
+  margin-left: 45%;
+  padding: 10px 20px;
+  background-color: #34acdb;
+  color: white;
+  border: 1px solid gray;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.btn:hover {
+  background-color: #3191d1;
+}
